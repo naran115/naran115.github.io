@@ -1,0 +1,55 @@
+---
+title: "Live Events: City of Lakewood and USC Athletics"
+subtitle: "EVENTS · COMMUNITY · OPERATIONS"
+description: "Planning and running a 1,000 person city event, coordinating youth sports leagues, and game day operations for NCAA Division I events."
+order: 3
+image: images/events.jpg
+categories: [Events, Community, Operations]
+---
+
+::: {.facts}
+::: {}
+[Scale]{.eyebrow}
+**About 1,000 attendees**
+:::
+::: {}
+[Roles]{.eyebrow}
+**Recreation Leader · Event Ops**
+:::
+::: {}
+[Years]{.eyebrow}
+**2022 to 2023**
+:::
+::: {}
+[Focus]{.eyebrow}
+**Guest experience**
+:::
+:::
+
+::: {.teal-callout}
+Events are where a brand meets people in person. Running them taught me to think about the experience step by step, which is the same thinking behind a good campaign.
+:::
+
+::: {.event-block}
+## City of Lakewood Halloween event
+
+[Recreation Leader · August 2022 to December 2023]{.small-muted}
+
+I designed and ran the games and activities segment of the city's Halloween event, which drew about 1,000 attendees. That meant planning the flow of each activity, coordinating vendors and materials, staying on budget, and supervising the volunteers who ran each station on the day.
+
+Beyond the big event, I coordinated the city's youth sports leagues in basketball, volleyball, flag football, and adult baseball: registration, scheduling, equipment, and recruiting volunteer coaches.
+:::
+
+::: {.event-block}
+## USC Athletics game days
+
+[Event Operations Staff · January 2022 to May 2022]{.small-muted}
+
+I worked game day operations for NCAA Division I events, from pre event setup and the alumni area to guest check in and press credentialing. Working alongside athletic staff showed me how much planning goes into an experience that should feel effortless to the people walking in.
+:::
+
+## What carries into brand work
+
+- **Thinking like the guest.** Every decision starts with what the person walking in will see and feel.
+- **Running the day itself.** Plans change on site, and volunteers need clear direction fast.
+- **Community first.** City events and leagues only work when people want to come back, the same goal as any brand.

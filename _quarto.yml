@@ -1,0 +1,56 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - work.qmd
+    - about.qmd
+    - work/*.qmd
+  resources:
+    - files/
+    - fonts/
+    - robots.txt
+
+website:
+  title: "Aldo Naranjo"
+  description: "Aldo Naranjo is a brand marketer in Los Angeles and Orange County with experience in campaigns, events, and client work, bilingual in English and Spanish."
+  site-url: https://naran115.github.io/
+  favicon: images/favicon.png
+  open-graph:
+    locale: en_US
+    image: images/og-card.png
+  twitter-card:
+    card-style: summary_large_image
+    image: images/og-card.png
+  navbar:
+    background: "#FFFFFF"
+    right:
+      - href: work.qmd
+        text: Work
+      - href: about.qmd
+        text: About
+      - href: files/Aldo_Naranjo_Resume.pdf
+        text: Resume
+      - href: mailto:aldonaranjo.1018@gmail.com
+        text: Contact
+      - icon: linkedin
+        href: https://www.linkedin.com/in/aldonaranjo
+        aria-label: LinkedIn
+  page-footer:
+    left: "© 2026 Aldo Naranjo"
+    right:
+      - text: "Email"
+        href: mailto:aldonaranjo.1018@gmail.com
+      - text: "LinkedIn"
+        href: https://www.linkedin.com/in/aldonaranjo
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme.scss]
+    css: fonts.css
+    toc: false
+    title-block-banner: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    include-in-header: _ga4.html

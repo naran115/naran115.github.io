@@ -1,0 +1,19 @@
+---
+title: "Work"
+subtitle: "Campaigns · Positioning · Events · Client results"
+description: "Selected work by Aldo Naranjo: an AMC Theatres brand campaign, nonprofit brand positioning, live events, and a paid search turnaround."
+toc: false
+listing:
+  id: work-grid
+  contents: work/*.qmd
+  type: grid
+  sort: "order"
+  categories: false
+  fields: [image, title, description]
+  grid-columns: 2
+  image-height: 260px
+  feed: false
+---
+
+::: {#work-grid}
+:::

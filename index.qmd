@@ -1,0 +1,72 @@
+---
+pagetitle: "Aldo Naranjo | Brand Marketing, Campaigns, Events"
+description: "Aldo Naranjo is a brand marketer in Los Angeles and Orange County. Campaign ideas built on audience insight, live events, and the data to prove what works."
+toc: false
+title-block-banner: false
+---
+
+::: {.hero}
+```{=html}
+<img src="images/aldo-headshot.jpg" alt="Aldo Naranjo" class="hero-photo">
+```
+
+::: {}
+# Aldo Naranjo {.unnumbered .unlisted}
+
+[Brand Marketing · Campaigns · Events]{.hero-role}
+
+I build campaigns around what an audience actually does, then use the data to prove they work. Theater trained, agency tested, and bilingual in English and Spanish. Based in Los Angeles and Orange County.
+
+[See my work](work.qmd){.big-button} [Resume](files/Aldo_Naranjo_Resume.pdf){.ghost-button}
+:::
+:::
+
+::: {.spec-sheet .work-sheet}
+::: {}
+[01]{.eyebrow}
+[Campaign ideas]{.spec-value}
+[Concepts that start from an audience insight and end with a clear way to measure them.]{.spec-label}
+:::
+::: {}
+[02]{.eyebrow}
+[Brand positioning]{.spec-value}
+[Finding the one story a brand can own, then shaping the message around it.]{.spec-label}
+:::
+::: {}
+[03]{.eyebrow}
+[Live events]{.spec-value}
+[Planning and running events for crowds of up to 1,000, from vendors to volunteers.]{.spec-label}
+:::
+::: {}
+[04]{.eyebrow}
+[Client work]{.spec-value}
+[Leading client meetings and decks, backed by paid media and analytics experience.]{.spec-label}
+:::
+:::
+
+## Selected work
+
+```{=html}
+<div class="doors">
+  <a class="door" href="work/amc-second-feature.html">
+    <span class="eyebrow">Brand campaign</span>
+    <h3>AMC: The Second Feature</h3>
+    <p>Turning blockbuster crowds into audiences for smaller films, one trailer reel vote at a time.</p>
+    <span class="door-arrow">VIEW PROJECT →</span>
+  </a>
+  <a class="door" href="work/wellness-ranch.html">
+    <span class="eyebrow">Brand positioning</span>
+    <h3>Wellness Ranch</h3>
+    <p>Reframing a nonprofit's story around the one thing an app can never offer: real connection.</p>
+    <span class="door-arrow">VIEW PROJECT →</span>
+  </a>
+  <a class="door" href="work/events.html">
+    <span class="eyebrow">Live events</span>
+    <h3>City and NCAA events</h3>
+    <p>Running a 1,000 person city event and game day operations for USC Athletics.</p>
+    <span class="door-arrow">VIEW PROJECT →</span>
+  </a>
+</div>
+```
+
+[All work →](work.qmd){.ghost-button}

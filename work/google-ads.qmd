@@ -1,0 +1,42 @@
+---
+title: "Paid Search Turnaround: 3x Monthly Leads"
+subtitle: "CLIENT RESULTS · GOOGLE ADS"
+description: "Rebuilding a lead generation account by fixing the bidding strategy order."
+order: 4
+image: images/google-ads.jpg
+categories: [Google Ads, PPC, Lead Generation]
+---
+
+::: {.facts}
+::: {}
+[Where]{.eyebrow}
+**Unbiazed (agency)**
+:::
+::: {}
+[Account]{.eyebrow}
+**Lead generation**
+:::
+::: {}
+[Fix]{.eyebrow}
+**Bid strategy sequence**
+:::
+::: {}
+[Result]{.eyebrow}
+**About 3x monthly leads**
+:::
+:::
+
+
+## The problem
+
+I inherited the account on a Maximize Conversions bid strategy, but it didn't have enough conversion data for Google's automated bidding to learn from. Volume stayed low.
+
+## What I changed
+
+1. Switched to **Maximize Clicks** to build traffic and give the account conversion history.
+2. Watched conversion volume until there was enough data to support smart bidding.
+3. Moved back to **conversion based bidding** once the data could carry it.
+
+## The result
+
+Monthly leads roughly **tripled**. The lesson: automated bidding needs data first, so sometimes the fastest route to more conversions is to stop optimizing for them for a while.
